@@ -235,7 +235,13 @@ body {
     padding-bottom: 30px;
   }
 }
-
+.search {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  flex: 1; /* 讓 .search 吃滿可用寬度 */
+  min-width: 0; /* 防止內容撐爆 flex */
+}
 .search-area {
   display: -webkit-box;
   display: -ms-flexbox;
@@ -243,6 +249,7 @@ body {
   -webkit-box-align: center;
   -ms-flex-align: center;
   align-items: center;
+  justify-content: space-between;
   max-width: 920px;
   margin: 0 auto;
   padding: 50px 0;
@@ -257,6 +264,7 @@ body {
     -webkit-box-orient: vertical;
     -webkit-box-direction: normal;
     -ms-flex-direction: column;
+
     flex-direction: column;
     -webkit-box-pack: center;
     -ms-flex-pack: center;
@@ -265,6 +273,7 @@ body {
 }
 
 .regionSearch {
+  flex-shrink: 0;
   width: 27.5%;
   min-height: 38px;
   text-indent: 0.5rem;
